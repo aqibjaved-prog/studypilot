@@ -1,0 +1,1140 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StudyPilot - Expert career counseling and admission guidance for Indian students. Get honest, affordable guidance for college admissions, entrance exams, and career decisions.">
+  <title>StudyPilot – Navigate Your Future with Confidence</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    
+    * {
+      scroll-behavior: smooth;
+    }
+    
+    .gradient-hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 50%, #0f172a 100%);
+    }
+    
+    .gradient-cta {
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    }
+    
+    .card-hover {
+      transition: all 0.3s ease;
+    }
+    
+    .card-hover:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    }
+    
+    .floating {
+      animation: float 6s ease-in-out infinite;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+    }
+    
+    .pulse-green {
+      animation: pulse-green 2s ease-in-out infinite;
+    }
+    
+    @keyframes pulse-green {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4); }
+      50% { box-shadow: 0 0 0 15px rgba(16, 185, 129, 0); }
+    }
+    
+    .typing-animation {
+      overflow: hidden;
+      border-right: 3px solid #10b981;
+      white-space: nowrap;
+      animation: typing 2s steps(30, end), blink-caret 0.75s step-end infinite;
+      display: inline-block;
+    }
+    
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+    
+    @keyframes blink-caret {
+      from, to { border-color: transparent; }
+      50% { border-color: #10b981; }
+    }
+    
+    .typing-complete {
+      border-right: none;
+      animation: none;
+    }
+    
+    .nav-link {
+      position: relative;
+    }
+    
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: #10b981;
+      transition: width 0.3s ease;
+    }
+    
+    .nav-link:hover::after {
+      width: 100%;
+    }
+    
+    .step-connector {
+      position: absolute;
+      top: 40px;
+      left: calc(50% + 40px);
+      width: calc(100% - 80px);
+      height: 2px;
+      background: linear-gradient(90deg, #10b981 0%, #e5e7eb 100%);
+    }
+    
+    .testimonial-card {
+      background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+    }
+    
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 1000;
+      transition: transform 0.3s ease;
+    }
+    
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+    }
+    
+    .mobile-menu {
+      transform: translateX(100%);
+      transition: transform 0.3s ease;
+    }
+    
+    .mobile-menu.active {
+      transform: translateX(0);
+    }
+    
+    .section-title {
+      position: relative;
+      display: inline-block;
+    }
+    
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 4px;
+      background: linear-gradient(90deg, #10b981, #059669);
+      border-radius: 2px;
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full bg-white text-slate-800 overflow-x-hidden">
+  <div id="app-wrapper" class="w-full h-full overflow-auto"><!-- Navigation -->
+   <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md shadow-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="flex items-center justify-between h-16 md:h-20"><!-- Logo --> <a href="#home" class="flex items-center gap-2 group">
+       <div class="w-10 h-10 md:w-12 md:h-12 bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-xl flex items-center justify-center shadow-lg group-hover:shadow-emerald-200 transition-all">
+        <svg class="w-6 h-6 md:w-7 md:h-7 text-white" viewbox="0 0 24 24" fill="currentColor"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z" /> <path d="M19 9l-2 1.09 2 1.09 2-1.09L19 9z" opacity="0.6" />
+        </svg>
+       </div>
+       <div class="flex flex-col"><span class="text-lg md:text-xl font-bold text-slate-800"> <span id="brand-text" class="typing-animation">StudyPilot</span> </span> <span class="text-[10px] md:text-xs text-slate-500 -mt-1 hidden sm:block">Navigate Your Future</span>
+       </div></a> <!-- Desktop Navigation -->
+      <div class="hidden lg:flex items-center gap-8"><a href="#home" class="nav-link text-slate-700 hover:text-emerald-600 font-medium transition-colors">Home</a> <a href="#services" class="nav-link text-slate-700 hover:text-emerald-600 font-medium transition-colors">Services</a> <a href="#about" class="nav-link text-slate-700 hover:text-emerald-600 font-medium transition-colors">About</a> <a href="#how-it-works" class="nav-link text-slate-700 hover:text-emerald-600 font-medium transition-colors">Process</a> <a href="#testimonials" class="nav-link text-slate-700 hover:text-emerald-600 font-medium transition-colors">Success Stories</a> <a href="#contact" class="nav-link text-slate-700 hover:text-emerald-600 font-medium transition-colors">Contact</a>
+      </div><!-- CTA Button -->
+      <div class="hidden md:flex items-center gap-4"><a href="#contact" id="nav-cta" class="px-6 py-2.5 bg-gradient-to-r from-emerald-500 to-emerald-600 text-white font-semibold rounded-full hover:shadow-lg hover:shadow-emerald-200 transition-all"> Get Started </a>
+      </div><!-- Mobile Menu Button --> <button id="mobile-menu-btn" class="lg:hidden p-2 text-slate-700 hover:bg-slate-100 rounded-lg transition-colors">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+       </svg></button>
+     </div>
+    </div><!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu fixed top-0 right-0 w-72 h-full bg-white shadow-2xl lg:hidden">
+     <div class="p-6"><button id="close-menu-btn" class="absolute top-4 right-4 p-2 text-slate-500 hover:bg-slate-100 rounded-lg">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+       </svg></button>
+      <div class="mt-12 flex flex-col gap-4"><a href="#home" class="mobile-nav-link py-3 px-4 text-slate-700 hover:bg-emerald-50 hover:text-emerald-600 rounded-lg font-medium transition-colors">Home</a> <a href="#services" class="mobile-nav-link py-3 px-4 text-slate-700 hover:bg-emerald-50 hover:text-emerald-600 rounded-lg font-medium transition-colors">Services</a> <a href="#about" class="mobile-nav-link py-3 px-4 text-slate-700 hover:bg-emerald-50 hover:text-emerald-600 rounded-lg font-medium transition-colors">About</a> <a href="#how-it-works" class="mobile-nav-link py-3 px-4 text-slate-700 hover:bg-emerald-50 hover:text-emerald-600 rounded-lg font-medium transition-colors">Process</a> <a href="#testimonials" class="mobile-nav-link py-3 px-4 text-slate-700 hover:bg-emerald-50 hover:text-emerald-600 rounded-lg font-medium transition-colors">Success Stories</a> <a href="#contact" class="mobile-nav-link py-3 px-4 text-slate-700 hover:bg-emerald-50 hover:text-emerald-600 rounded-lg font-medium transition-colors">Contact</a> <a href="#contact" class="mt-4 py-3 px-6 bg-gradient-to-r from-emerald-500 to-emerald-600 text-white font-semibold rounded-full text-center">Get Started</a>
+      </div>
+     </div>
+    </div>
+   </nav><!-- Hero Section -->
+   <section id="home" class="gradient-hero min-h-screen flex items-center pt-20 relative overflow-hidden"><!-- Background Elements -->
+    <div class="absolute inset-0 overflow-hidden">
+     <div class="absolute top-20 left-10 w-72 h-72 bg-emerald-500/10 rounded-full blur-3xl"></div>
+     <div class="absolute bottom-20 right-10 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl"></div>
+     <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-emerald-400/5 rounded-full blur-3xl"></div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 relative z-10">
+     <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div class="text-center lg:text-left">
+       <div class="inline-flex items-center gap-2 px-4 py-2 bg-emerald-500/20 rounded-full mb-6"><span class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></span> <span class="text-emerald-300 text-sm font-medium">Trusted by 5000+ Students</span>
+       </div>
+       <h1 id="hero-heading" class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">Guiding Your Career, <span class="text-emerald-400">One Right Decision</span> at a Time</h1>
+       <p id="hero-subheading" class="text-lg md:text-xl text-slate-300 mb-4">Admission Guidance • Career Counseling • Exam Support</p>
+       <p class="text-slate-400 mb-8 max-w-lg mx-auto lg:mx-0">Expert guidance for Class 10-12 students, graduates, and aspirants seeking admission to top Indian universities. Make confident career decisions with honest, affordable support.</p>
+       <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start"><a href="#" id="hero-whatsapp-btn" class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold rounded-full shadow-lg shadow-emerald-500/30 transition-all hover:shadow-xl hover:shadow-emerald-500/40 pulse-green">
+         <svg class="w-6 h-6" viewbox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+         </svg> Get Career Guidance </a> <a href="#services" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white/10 hover:bg-white/20 text-white font-semibold rounded-full border border-white/20 transition-all"> Explore Services 
+         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+         </svg></a>
+       </div><!-- Trust Badges -->
+       <div class="mt-12 flex flex-wrap items-center justify-center lg:justify-start gap-6">
+        <div class="flex items-center gap-2 text-slate-400">
+         <svg class="w-5 h-5 text-emerald-400" fill="currentColor" viewbox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+         </svg><span class="text-sm">100% Transparent</span>
+        </div>
+        <div class="flex items-center gap-2 text-slate-400">
+         <svg class="w-5 h-5 text-emerald-400" fill="currentColor" viewbox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+         </svg><span class="text-sm">Affordable Fees</span>
+        </div>
+        <div class="flex items-center gap-2 text-slate-400">
+         <svg class="w-5 h-5 text-emerald-400" fill="currentColor" viewbox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+         </svg><span class="text-sm">Expert Counselors</span>
+        </div>
+       </div>
+      </div><!-- Hero Illustration -->
+      <div class="hidden lg:flex justify-center items-center">
+       <div class="relative floating">
+        <div class="w-80 h-80 bg-gradient-to-br from-emerald-400/20 to-blue-400/20 rounded-full flex items-center justify-center">
+         <div class="w-64 h-64 bg-gradient-to-br from-emerald-400/30 to-blue-400/30 rounded-full flex items-center justify-center">
+          <div class="w-48 h-48 bg-white/10 backdrop-blur-sm rounded-full flex items-center justify-center shadow-2xl">
+           <svg class="w-24 h-24 text-white" viewbox="0 0 24 24" fill="currentColor"><path d="M12 3L1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z" />
+           </svg>
+          </div>
+         </div>
+        </div><!-- Floating Cards -->
+        <div class="absolute -top-4 -right-4 bg-white rounded-2xl p-4 shadow-xl animate-bounce" style="animation-duration: 3s;">
+         <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-emerald-100 rounded-full flex items-center justify-center"><span class="text-xl">🎓</span>
+          </div>
+          <div>
+           <p class="text-xs text-slate-500">Success Rate</p>
+           <p class="text-lg font-bold text-slate-800">95%+</p>
+          </div>
+         </div>
+        </div>
+        <div class="absolute -bottom-4 -left-4 bg-white rounded-2xl p-4 shadow-xl animate-bounce" style="animation-duration: 4s; animation-delay: 1s;">
+         <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center"><span class="text-xl">⭐</span>
+          </div>
+          <div>
+           <p class="text-xs text-slate-500">Student Rating</p>
+           <p class="text-lg font-bold text-slate-800">4.9/5</p>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div><!-- Scroll Indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce"><a href="#why-us" class="flex flex-col items-center gap-2 text-slate-400 hover:text-white transition-colors"> <span class="text-sm">Scroll Down</span>
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+      </svg></a>
+    </div>
+   </section><!-- Why StudyPilot Section -->
+   <section id="why-us" class="py-20 md:py-28 bg-gradient-to-b from-slate-50 to-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-16"><span class="inline-block px-4 py-2 bg-emerald-100 text-emerald-700 rounded-full text-sm font-semibold mb-4">Why Choose Us</span>
+      <h2 class="section-title text-3xl md:text-4xl lg:text-5xl font-bold text-slate-800 mb-6">Why StudyPilot?</h2>
+      <p class="text-lg text-slate-600 max-w-2xl mx-auto mt-8">We believe every student deserves honest guidance and the chance to make informed career decisions without breaking the bank.</p>
+     </div>
+     <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8"><!-- Feature 1 -->
+      <div class="card-hover bg-white rounded-3xl p-8 border border-slate-100 shadow-sm hover:border-emerald-200">
+       <div class="w-16 h-16 bg-gradient-to-br from-emerald-400 to-emerald-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-emerald-200">
+        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+        </svg>
+       </div>
+       <h3 class="text-xl font-bold text-slate-800 mb-3">Expert Guidance</h3>
+       <p class="text-slate-600">Experienced counselors who understand the Indian education system and career landscape.</p>
+      </div><!-- Feature 2 -->
+      <div class="card-hover bg-white rounded-3xl p-8 border border-slate-100 shadow-sm hover:border-emerald-200">
+       <div class="w-16 h-16 bg-gradient-to-br from-blue-400 to-blue-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-blue-200">
+        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+        </svg>
+       </div>
+       <h3 class="text-xl font-bold text-slate-800 mb-3">100% Transparent</h3>
+       <p class="text-slate-600">Honest advice with no hidden agendas. We tell you what you need to hear, not what you want to hear.</p>
+      </div><!-- Feature 3 -->
+      <div class="card-hover bg-white rounded-3xl p-8 border border-slate-100 shadow-sm hover:border-emerald-200">
+       <div class="w-16 h-16 bg-gradient-to-br from-amber-400 to-amber-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-amber-200">
+        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+       </div>
+       <h3 class="text-xl font-bold text-slate-800 mb-3">Affordable Services</h3>
+       <p class="text-slate-600">Quality career guidance shouldn't cost a fortune. Our services are priced for every family.</p>
+      </div><!-- Feature 4 -->
+      <div class="card-hover bg-white rounded-3xl p-8 border border-slate-100 shadow-sm hover:border-emerald-200">
+       <div class="w-16 h-16 bg-gradient-to-br from-purple-400 to-purple-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-purple-200">
+        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+        </svg>
+       </div>
+       <h3 class="text-xl font-bold text-slate-800 mb-3">Student-First</h3>
+       <p class="text-slate-600">Your success is our priority. We focus on what's best for your future, not commissions.</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Services Section -->
+   <section id="services" class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-16"><span class="inline-block px-4 py-2 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold mb-4">Our Services</span>
+      <h2 class="section-title text-3xl md:text-4xl lg:text-5xl font-bold text-slate-800 mb-6">How We Help You Succeed</h2>
+      <p class="text-lg text-slate-600 max-w-2xl mx-auto mt-8">Comprehensive support from career discovery to final admission. We're with you at every step.</p>
+     </div>
+     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"><!-- Service 1 -->
+      <div class="card-hover group bg-gradient-to-br from-slate-50 to-white rounded-3xl p-8 border border-slate-100 hover:border-emerald-300 relative overflow-hidden">
+       <div class="absolute top-0 right-0 w-32 h-32 bg-emerald-100 rounded-full -translate-y-1/2 translate-x-1/2 opacity-50 group-hover:scale-150 transition-transform duration-500"></div>
+       <div class="relative">
+        <div class="w-14 h-14 bg-emerald-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform"><span class="text-2xl">🎯</span>
+        </div>
+        <h3 class="text-xl font-bold text-slate-800 mb-3">Career Counseling</h3>
+        <p class="text-slate-600 mb-4">Personalized career assessment and guidance based on your interests, aptitude, and goals.</p>
+        <ul class="space-y-2 text-sm text-slate-500">
+         <li class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-emerald-500" fill="currentColor" viewbox="0 0 20 20">
+           <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+          </svg> Career aptitude analysis</li>
+         <li class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-emerald-500" fill="currentColor" viewbox="0 0 20 20">
+           <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+          </svg> Industry insights</li>
+         <li class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-emerald-500" fill="currentColor" viewbox="0 0 20 20">
+           <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+          </svg> Future scope guidance</li>
+        </ul>
+       </div>
+      </div><!-- Service 2 -->
+      <div class="card-hover group bg-gradient-to-br from-slate-50 to-white rounded-3xl p-8 border border-slate-100 hover:border-blue-300 relative overflow-hidden">
+       <div class="absolute top-0 right-0 w-32 h-32 bg-blue-100 rounded-full -translate-y-1/2 translate-x-1/2 opacity-50 group-hover:scale-150 transition-transform duration-500"></div>
+       <div class="relative">
+        <div class="w-14 h-14 bg-blue-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform"><span class="text-2xl">🏛️</span>
+        </div>
+        <h3 class="text-xl font-bold text-slate-800 mb-3">College &amp; Course Selection</h3>
+        <p class="text-slate-600 mb-4">Expert guidance to choose the right college and course that matches your profile and aspirations.</p>
+        <ul class="space-y-2 text-sm text-slate-500">
+         <li class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-blue-500" fill="currentColor" viewbox="0 0 20 20">
+           <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+          </svg> University comparisons</li>
+         <li class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-blue-500" fill="currentColor" viewbox="0 0 20 20">
+           <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+          </svg> Course-career mapping</li>
+         <li class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-blue-500" fill="currentColor" viewbox="0 0 20 20">
+           <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+          </svg> Fee structure analysis</li>
+        </ul>
+       </div>
+      </div><!-- Service 3 -->
+      <div class="card-hover group bg-gradient-to-br from-slate-50 to-white rounded-3xl p-8 border border-slate-100 hover:border-purple-300 relative overflow-hidden">
+       <div class="absolute top-0 right-0 w-32 h-32 bg-purple-100 rounded-full -translate-y-1/2 translate-x-1/2 opacity-50 group-hover:scale-150 transition-transform duration-500"></div>
+       <div class="relative">
+        <div class="w-14 h-14 bg-purple-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform"><span class="text-2xl">📝</span>
+        </div>
+        <h3 class="text-xl font-bold text-slate-800 mb-3">Application Assistance</h3>
+        <p class="text-slate-600 mb-4">Complete support with admission forms, document preparation, and application submissions.</p>
+        <ul class="space-y-2 text-sm text-slate-500">
+         <li class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-purple-500" fill="currentColor" viewbox="0 0 20 20">
+           <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+          </svg> Form filling support</li>
+         <li class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-purple-500" fill="currentColor" viewbox="0 0 20 20">
+           <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+          </svg> Document checklist</li>
+         <li class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-purple-500" fill="currentColor" viewbox="0 0 20 20">
+           <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+          </svg> Deadline tracking</li>
+        </ul>
+       </div>
+      </div><!-- Service 4 -->
+      <div class="card-hover group bg-gradient-to-br from-slate-50 to-white rounded-3xl p-8 border border-slate-100 hover:border-amber-300 relative overflow-hidden">
+       <div class="absolute top-0 right-0 w-32 h-32 bg-amber-100 rounded-full -translate-y-1/2 translate-x-1/2 opacity-50 group-hover:scale-150 transition-transform duration-500"></div>
+       <div class="relative">
+        <div class="w-14 h-14 bg-amber-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform"><span class="text-2xl">📚</span>
+        </div>
+        <h3 class="text-xl font-bold text-slate-800 mb-3">Entrance Exam Guidance</h3>
+        <p class="text-slate-600 mb-4">Strategic guidance for CUET, university entrance exams, and competitive tests.</p>
+        <ul class="space-y-2 text-sm text-slate-500">
+         <li class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-amber-500" fill="currentColor" viewbox="0 0 20 20">
+           <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+          </svg> Exam strategy planning</li>
+         <li class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-amber-500" fill="currentColor" viewbox="0 0 20 20">
+           <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+          </svg> Study resources</li>
+         <li class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-amber-500" fill="currentColor" viewbox="0 0 20 20">
+           <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+          </svg> Important dates alerts</li>
+        </ul>
+       </div>
+      </div><!-- Service 5 -->
+      <div class="card-hover group bg-gradient-to-br from-slate-50 to-white rounded-3xl p-8 border border-slate-100 hover:border-rose-300 relative overflow-hidden">
+       <div class="absolute top-0 right-0 w-32 h-32 bg-rose-100 rounded-full -translate-y-1/2 translate-x-1/2 opacity-50 group-hover:scale-150 transition-transform duration-500"></div>
+       <div class="relative">
+        <div class="w-14 h-14 bg-rose-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform"><span class="text-2xl">🎫</span>
+        </div>
+        <h3 class="text-xl font-bold text-slate-800 mb-3">Admit Card &amp; Counselling</h3>
+        <p class="text-slate-600 mb-4">Support with admit card downloads, counselling registrations, and seat allotment process.</p>
+        <ul class="space-y-2 text-sm text-slate-500">
+         <li class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-rose-500" fill="currentColor" viewbox="0 0 20 20">
+           <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+          </svg> Admit card assistance</li>
+         <li class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-rose-500" fill="currentColor" viewbox="0 0 20 20">
+           <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+          </svg> Counselling guidance</li>
+         <li class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-rose-500" fill="currentColor" viewbox="0 0 20 20">
+           <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+          </svg> Choice filling strategy</li>
+        </ul>
+       </div>
+      </div><!-- Service 6 -->
+      <div class="card-hover group bg-gradient-to-br from-slate-50 to-white rounded-3xl p-8 border border-slate-100 hover:border-teal-300 relative overflow-hidden">
+       <div class="absolute top-0 right-0 w-32 h-32 bg-teal-100 rounded-full -translate-y-1/2 translate-x-1/2 opacity-50 group-hover:scale-150 transition-transform duration-500"></div>
+       <div class="relative">
+        <div class="w-14 h-14 bg-teal-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform"><span class="text-2xl">🛡️</span>
+        </div>
+        <h3 class="text-xl font-bold text-slate-800 mb-3">Backup College Options</h3>
+        <p class="text-slate-600 mb-4">Strategic backup plans to ensure you have multiple admission options secured.</p>
+        <ul class="space-y-2 text-sm text-slate-500">
+         <li class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-teal-500" fill="currentColor" viewbox="0 0 20 20">
+           <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+          </svg> Safety school options</li>
+         <li class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-teal-500" fill="currentColor" viewbox="0 0 20 20">
+           <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+          </svg> Multiple applications</li>
+         <li class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-teal-500" fill="currentColor" viewbox="0 0 20 20">
+           <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+          </svg> Risk management</li>
+        </ul>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Who We Help Section -->
+   <section id="who-we-help" class="py-20 md:py-28 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 relative overflow-hidden">
+    <div class="absolute inset-0">
+     <div class="absolute top-0 left-0 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl"></div>
+     <div class="absolute bottom-0 right-0 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl"></div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+     <div class="text-center mb-16"><span class="inline-block px-4 py-2 bg-emerald-500/20 text-emerald-400 rounded-full text-sm font-semibold mb-4">Who We Help</span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">Perfect For Students Like You</h2>
+      <p class="text-lg text-slate-400 max-w-2xl mx-auto">Whether you're just finishing school or exploring higher education options, we've got you covered.</p>
+     </div>
+     <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6"><!-- Student Type 1 -->
+      <div class="group bg-white/5 backdrop-blur-sm rounded-3xl p-8 border border-white/10 hover:border-emerald-500/50 hover:bg-white/10 transition-all">
+       <div class="w-20 h-20 bg-gradient-to-br from-emerald-400 to-emerald-600 rounded-2xl flex items-center justify-center mb-6 mx-auto group-hover:scale-110 transition-transform"><span class="text-4xl">📖</span>
+       </div>
+       <h3 class="text-xl font-bold text-white text-center mb-3">Class 10 &amp; 12 Students</h3>
+       <p class="text-slate-400 text-center text-sm">Choosing the right stream and planning your educational path after boards.</p>
+      </div><!-- Student Type 2 -->
+      <div class="group bg-white/5 backdrop-blur-sm rounded-3xl p-8 border border-white/10 hover:border-blue-500/50 hover:bg-white/10 transition-all">
+       <div class="w-20 h-20 bg-gradient-to-br from-blue-400 to-blue-600 rounded-2xl flex items-center justify-center mb-6 mx-auto group-hover:scale-110 transition-transform"><span class="text-4xl">💼</span>
+       </div>
+       <h3 class="text-xl font-bold text-white text-center mb-3">BBA/BCA Aspirants</h3>
+       <p class="text-slate-400 text-center text-sm">Looking for the best management and computer application programs.</p>
+      </div><!-- Student Type 3 -->
+      <div class="group bg-white/5 backdrop-blur-sm rounded-3xl p-8 border border-white/10 hover:border-purple-500/50 hover:bg-white/10 transition-all">
+       <div class="w-20 h-20 bg-gradient-to-br from-purple-400 to-purple-600 rounded-2xl flex items-center justify-center mb-6 mx-auto group-hover:scale-110 transition-transform"><span class="text-4xl">🎓</span>
+       </div>
+       <h3 class="text-xl font-bold text-white text-center mb-3">BA/BSc Aspirants</h3>
+       <p class="text-slate-400 text-center text-sm">Exploring arts, science, and humanities programs at top universities.</p>
+      </div><!-- Student Type 4 -->
+      <div class="group bg-white/5 backdrop-blur-sm rounded-3xl p-8 border border-white/10 hover:border-amber-500/50 hover:bg-white/10 transition-all">
+       <div class="w-20 h-20 bg-gradient-to-br from-amber-400 to-amber-600 rounded-2xl flex items-center justify-center mb-6 mx-auto group-hover:scale-110 transition-transform"><span class="text-4xl">🏆</span>
+       </div>
+       <h3 class="text-xl font-bold text-white text-center mb-3">CUET &amp; Entrance Students</h3>
+       <p class="text-slate-400 text-center text-sm">Preparing for CUET and university entrance examinations.</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- How It Works Section -->
+   <section id="how-it-works" class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-16"><span class="inline-block px-4 py-2 bg-purple-100 text-purple-700 rounded-full text-sm font-semibold mb-4">Our Process</span>
+      <h2 class="section-title text-3xl md:text-4xl lg:text-5xl font-bold text-slate-800 mb-6">How It Works</h2>
+      <p class="text-lg text-slate-600 max-w-2xl mx-auto mt-8">Simple, straightforward process to get you started on your career journey.</p>
+     </div>
+     <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 relative"><!-- Step 1 -->
+      <div class="relative">
+       <div class="hidden lg:block step-connector"></div>
+       <div class="bg-gradient-to-br from-emerald-50 to-white rounded-3xl p-8 border-2 border-emerald-200 relative">
+        <div class="absolute -top-5 left-1/2 -translate-x-1/2 w-10 h-10 bg-emerald-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg shadow-emerald-200">
+         1
+        </div>
+        <div class="text-center mt-4">
+         <div class="w-16 h-16 bg-emerald-100 rounded-2xl flex items-center justify-center mx-auto mb-4"><span class="text-3xl">📞</span>
+         </div>
+         <h3 class="text-lg font-bold text-slate-800 mb-2">Contact Us</h3>
+         <p class="text-slate-600 text-sm">Reach out via WhatsApp or our contact form to start your journey.</p>
+        </div>
+       </div>
+      </div><!-- Step 2 -->
+      <div class="relative">
+       <div class="hidden lg:block step-connector"></div>
+       <div class="bg-gradient-to-br from-blue-50 to-white rounded-3xl p-8 border-2 border-blue-200 relative">
+        <div class="absolute -top-5 left-1/2 -translate-x-1/2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg shadow-blue-200">
+         2
+        </div>
+        <div class="text-center mt-4">
+         <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-4"><span class="text-3xl">🔍</span>
+         </div>
+         <h3 class="text-lg font-bold text-slate-800 mb-2">Profile Evaluation</h3>
+         <p class="text-slate-600 text-sm">We assess your academic profile, interests, and career goals.</p>
+        </div>
+       </div>
+      </div><!-- Step 3 -->
+      <div class="relative">
+       <div class="hidden lg:block step-connector"></div>
+       <div class="bg-gradient-to-br from-purple-50 to-white rounded-3xl p-8 border-2 border-purple-200 relative">
+        <div class="absolute -top-5 left-1/2 -translate-x-1/2 w-10 h-10 bg-purple-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg shadow-purple-200">
+         3
+        </div>
+        <div class="text-center mt-4">
+         <div class="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mx-auto mb-4"><span class="text-3xl">🗺️</span>
+         </div>
+         <h3 class="text-lg font-bold text-slate-800 mb-2">Guidance &amp; Support</h3>
+         <p class="text-slate-600 text-sm">Receive personalized recommendations and strategic planning.</p>
+        </div>
+       </div>
+      </div><!-- Step 4 -->
+      <div class="relative">
+       <div class="bg-gradient-to-br from-amber-50 to-white rounded-3xl p-8 border-2 border-amber-200 relative">
+        <div class="absolute -top-5 left-1/2 -translate-x-1/2 w-10 h-10 bg-amber-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg shadow-amber-200">
+         4
+        </div>
+        <div class="text-center mt-4">
+         <div class="w-16 h-16 bg-amber-100 rounded-2xl flex items-center justify-center mx-auto mb-4"><span class="text-3xl">🎉</span>
+         </div>
+         <h3 class="text-lg font-bold text-slate-800 mb-2">Application Help</h3>
+         <p class="text-slate-600 text-sm">We assist with applications and support you through counselling.</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- About Section -->
+   <section id="about" class="py-20 md:py-28 bg-gradient-to-b from-slate-50 to-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <div><span class="inline-block px-4 py-2 bg-emerald-100 text-emerald-700 rounded-full text-sm font-semibold mb-4">About StudyPilot</span>
+       <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-800 mb-6">Empowering Students to Make Confident Decisions</h2>
+       <p class="text-lg text-slate-600 mb-6">StudyPilot was founded with a simple belief: every student deserves honest, affordable career guidance. We saw too many families confused by the complex admission process and misguided by false promises.</p>
+       <p class="text-slate-600 mb-8">Our team of experienced counselors provides transparent advice, focusing solely on what's best for your future. We don't make unrealistic guarantees – instead, we give you the knowledge and support to make informed decisions. We also provide specialized guidance for admissions to Jamia Millia Islamia (JMI) schools and universities.</p>
+       <div class="grid grid-cols-2 gap-6 mb-8">
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+         <div class="text-3xl font-bold text-emerald-600 mb-1">
+          5000+
+         </div>
+         <div class="text-slate-600 text-sm">
+          Students Guided
+         </div>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+         <div class="text-3xl font-bold text-blue-600 mb-1">
+          95%
+         </div>
+         <div class="text-slate-600 text-sm">
+          Success Rate
+         </div>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+         <div class="text-3xl font-bold text-purple-600 mb-1">
+          200+
+         </div>
+         <div class="text-slate-600 text-sm">
+          Partner Colleges
+         </div>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+         <div class="text-3xl font-bold text-amber-600 mb-1">
+          4.9★
+         </div>
+         <div class="text-slate-600 text-sm">
+          Student Rating
+         </div>
+        </div>
+       </div><!-- Mission & Vision -->
+       <div class="space-y-4">
+        <div class="flex items-start gap-4 bg-emerald-50 rounded-2xl p-5">
+         <div class="w-12 h-12 bg-emerald-500 rounded-xl flex items-center justify-center flex-shrink-0">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+          </svg>
+         </div>
+         <div>
+          <h4 class="font-bold text-slate-800 mb-1">Our Mission</h4>
+          <p class="text-slate-600 text-sm">To provide honest, affordable career guidance that empowers students and families to make confident educational decisions.</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-4 bg-blue-50 rounded-2xl p-5">
+         <div class="w-12 h-12 bg-blue-500 rounded-xl flex items-center justify-center flex-shrink-0">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+          </svg>
+         </div>
+         <div>
+          <h4 class="font-bold text-slate-800 mb-1">Our Vision</h4>
+          <p class="text-slate-600 text-sm">To become India's most trusted career guidance platform, helping every student navigate their future with confidence.</p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="relative">
+       <div class="bg-gradient-to-br from-emerald-100 to-blue-100 rounded-3xl p-8 relative">
+        <div class="absolute -top-4 -right-4 w-24 h-24 bg-emerald-200 rounded-full opacity-50"></div>
+        <div class="absolute -bottom-4 -left-4 w-32 h-32 bg-blue-200 rounded-full opacity-50"></div>
+        <div class="relative bg-white rounded-2xl p-6 shadow-xl">
+         <div class="flex items-center gap-4 mb-6">
+          <div class="w-16 h-16 bg-gradient-to-br from-emerald-400 to-emerald-600 rounded-2xl flex items-center justify-center">
+           <svg class="w-8 h-8 text-white" viewbox="0 0 24 24" fill="currentColor"><path d="M12 3L1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z" />
+           </svg>
+          </div>
+          <div>
+           <h3 class="text-xl font-bold text-slate-800">StudyPilot</h3>
+           <p class="text-slate-500 text-sm">Your Career Navigator</p>
+          </div>
+         </div>
+         <div class="space-y-4">
+          <div class="flex items-center gap-3 text-slate-700">
+           <svg class="w-5 h-5 text-emerald-500" fill="currentColor" viewbox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+           </svg><span>Verified Counselors</span>
+          </div>
+          <div class="flex items-center gap-3 text-slate-700">
+           <svg class="w-5 h-5 text-emerald-500" fill="currentColor" viewbox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+           </svg><span>No Hidden Charges</span>
+          </div>
+          <div class="flex items-center gap-3 text-slate-700">
+           <svg class="w-5 h-5 text-emerald-500" fill="currentColor" viewbox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+           </svg><span>Personalized Approach</span>
+          </div>
+          <div class="flex items-center gap-3 text-slate-700">
+           <svg class="w-5 h-5 text-emerald-500" fill="currentColor" viewbox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+           </svg><span>Continuous Support</span>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Testimonials Section -->
+   <section id="testimonials" class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-16"><span class="inline-block px-4 py-2 bg-amber-100 text-amber-700 rounded-full text-sm font-semibold mb-4">Success Stories</span>
+      <h2 class="section-title text-3xl md:text-4xl lg:text-5xl font-bold text-slate-800 mb-6">What Our Students Say</h2>
+      <p class="text-lg text-slate-600 max-w-2xl mx-auto mt-8">Real stories from students and parents who trusted StudyPilot with their career decisions.</p>
+     </div>
+     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"><!-- Testimonial 1 -->
+      <div class="testimonial-card rounded-3xl p-8 border border-slate-100 shadow-sm hover:shadow-lg transition-shadow">
+       <div class="flex items-center gap-1 mb-4"><span class="text-amber-400 text-xl">★</span> <span class="text-amber-400 text-xl">★</span> <span class="text-amber-400 text-xl">★</span> <span class="text-amber-400 text-xl">★</span> <span class="text-amber-400 text-xl">★</span>
+       </div>
+       <p class="text-slate-600 mb-6 italic">"StudyPilot helped me get into my dream college! Their honest advice about backup options gave my family peace of mind. Highly recommend!"</p>
+       <div class="flex items-center gap-4">
+        <div class="w-12 h-12 bg-gradient-to-br from-emerald-400 to-emerald-600 rounded-full flex items-center justify-center text-white font-bold">
+         A
+        </div>
+        <div>
+         <div class="font-semibold text-slate-800">
+          Aarav Sharma
+         </div>
+         <div class="text-sm text-slate-500">
+          BBA Student, Delhi University
+         </div>
+        </div>
+       </div>
+      </div><!-- Testimonial 2 -->
+      <div class="testimonial-card rounded-3xl p-8 border border-slate-100 shadow-sm hover:shadow-lg transition-shadow">
+       <div class="flex items-center gap-1 mb-4"><span class="text-amber-400 text-xl">★</span> <span class="text-amber-400 text-xl">★</span> <span class="text-amber-400 text-xl">★</span> <span class="text-amber-400 text-xl">★</span> <span class="text-amber-400 text-xl">★</span>
+       </div>
+       <p class="text-slate-600 mb-6 italic">"As a parent, I was confused about the admission process. StudyPilot made everything clear and simple. Their team was patient and supportive throughout."</p>
+       <div class="flex items-center gap-4">
+        <div class="w-12 h-12 bg-gradient-to-br from-blue-400 to-blue-600 rounded-full flex items-center justify-center text-white font-bold">
+         P
+        </div>
+        <div>
+         <div class="font-semibold text-slate-800">
+          Priya Mehta
+         </div>
+         <div class="text-sm text-slate-500">
+          Parent of BCA Student
+         </div>
+        </div>
+       </div>
+      </div><!-- Testimonial 3 -->
+      <div class="testimonial-card rounded-3xl p-8 border border-slate-100 shadow-sm hover:shadow-lg transition-shadow">
+       <div class="flex items-center gap-1 mb-4"><span class="text-amber-400 text-xl">��</span> <span class="text-amber-400 text-xl">★</span> <span class="text-amber-400 text-xl">★</span> <span class="text-amber-400 text-xl">★</span> <span class="text-amber-400 text-xl">★</span>
+       </div>
+       <p class="text-slate-600 mb-6 italic">"I was totally lost after Class 12. StudyPilot's career counseling helped me discover my passion for computer science. Now I'm pursuing BCA at a top college!"</p>
+       <div class="flex items-center gap-4">
+        <div class="w-12 h-12 bg-gradient-to-br from-purple-400 to-purple-600 rounded-full flex items-center justify-center text-white font-bold">
+         R
+        </div>
+        <div>
+         <div class="font-semibold text-slate-800">
+          Rohan Gupta
+         </div>
+         <div class="text-sm text-slate-500">
+          BCA Student, IP University
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- FAQ Section -->
+   <section id="faq" class="py-20 md:py-28 bg-gradient-to-b from-slate-50 to-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-16"><span class="inline-block px-4 py-2 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold mb-4">FAQs</span>
+      <h2 class="section-title text-3xl md:text-4xl lg:text-5xl font-bold text-slate-800 mb-6">Frequently Asked Questions</h2>
+     </div>
+     <div class="space-y-4" id="faq-container"><!-- FAQ 1 -->
+      <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden"><button class="faq-button w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-slate-50 transition-colors"> <span class="font-semibold text-slate-800">Do you guarantee admission to a specific college?</span>
+        <svg class="faq-icon w-5 h-5 text-slate-500 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg></button>
+       <div class="faq-content hidden px-6 pb-5">
+        <p class="text-slate-600">No, we don't make false promises. Admission depends on many factors including your scores, seat availability, and competition. We provide honest guidance to maximize your chances and help you prepare strong backup options.</p>
+       </div>
+      </div><!-- FAQ 2 -->
+      <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden"><button class="faq-button w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-slate-50 transition-colors"> <span class="font-semibold text-slate-800">What are your service charges?</span>
+        <svg class="faq-icon w-5 h-5 text-slate-500 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg></button>
+       <div class="faq-content hidden px-6 pb-5">
+        <p class="text-slate-600">Our services are affordably priced. Contact us on WhatsApp for a detailed fee structure based on the services you need. We offer packages for individual services as well as comprehensive guidance.</p>
+       </div>
+      </div><!-- FAQ 3 -->
+      <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden"><button class="faq-button w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-slate-50 transition-colors"> <span class="font-semibold text-slate-800">Is the consultation fee refundable?</span>
+        <svg class="faq-icon w-5 h-5 text-slate-500 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg></button>
+       <div class="faq-content hidden px-6 pb-5">
+        <p class="text-slate-600">Service fees are non-refundable once the consultation process begins. However, we ensure you receive complete value for your investment with dedicated support throughout your journey.</p>
+       </div>
+      </div><!-- FAQ 4 -->
+      <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden"><button class="faq-button w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-slate-50 transition-colors"> <span class="font-semibold text-slate-800">How long does the guidance process take?</span>
+        <svg class="faq-icon w-5 h-5 text-slate-500 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg></button>
+       <div class="faq-content hidden px-6 pb-5">
+        <p class="text-slate-600">The timeline depends on your needs. Career counseling sessions can be completed in 1-2 weeks. For comprehensive admission support, we work with you from application through final admission – typically 2-4 months.</p>
+       </div>
+      </div><!-- FAQ 5 -->
+      <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden"><button class="faq-button w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-slate-50 transition-colors"> <span class="font-semibold text-slate-800">Can you help with colleges outside Delhi?</span>
+        <svg class="faq-icon w-5 h-5 text-slate-500 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg></button>
+       <div class="faq-content hidden px-6 pb-5">
+        <p class="text-slate-600">Yes! We provide guidance for colleges and universities across India, including central universities, state universities, and private institutions. Our network covers major education hubs nationwide.</p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- CTA Section -->
+   <section class="py-20 md:py-28 gradient-cta relative overflow-hidden">
+    <div class="absolute inset-0">
+     <div class="absolute top-0 left-0 w-64 h-64 bg-white/10 rounded-full blur-3xl"></div>
+     <div class="absolute bottom-0 right-0 w-96 h-96 bg-white/10 rounded-full blur-3xl"></div>
+    </div>
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+     <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">Start Your Admission Journey with StudyPilot</h2>
+     <p class="text-lg text-emerald-100 mb-10 max-w-2xl mx-auto">Don't let confusion hold you back. Get expert guidance today and take the first step toward your dream career.</p>
+     <div class="flex flex-col sm:flex-row gap-4 justify-center"><a href="#" id="cta-whatsapp-btn" class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-white text-emerald-600 font-bold rounded-full shadow-xl hover:shadow-2xl hover:scale-105 transition-all">
+       <svg class="w-6 h-6" viewbox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+       </svg> Chat on WhatsApp </a> <a href="https://forms.gle/5pQaywaqVXJU6PXj8" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-emerald-700 hover:bg-emerald-800 text-white font-bold rounded-full transition-all"> Fill Inquiry Form 
+       <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+       </svg></a>
+     </div>
+    </div>
+   </section><!-- Contact Section -->
+   <section id="contact" class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-16"><span class="inline-block px-4 py-2 bg-emerald-100 text-emerald-700 rounded-full text-sm font-semibold mb-4">Get In Touch</span>
+      <h2 class="section-title text-3xl md:text-4xl lg:text-5xl font-bold text-slate-800 mb-6">Contact Us</h2>
+      <p class="text-lg text-slate-600 max-w-2xl mx-auto mt-8">Have questions? Reach out to us and we'll get back to you as soon as possible.</p>
+     </div>
+     <div class="max-w-2xl mx-auto"><!-- Contact Info -->
+      <div>
+       <h3 class="text-2xl font-bold text-slate-800 mb-6 text-center">Let's Talk About Your Future</h3>
+       <p class="text-slate-600 mb-8 text-center">Whether you're a student or a parent, we're here to help you navigate the complex world of admissions and career choices. Reach out today for a free initial consultation.</p>
+       <div class="space-y-6"><!-- WhatsApp --> <a href="#" id="contact-whatsapp-link" class="flex items-center gap-4 p-4 bg-emerald-50 rounded-2xl hover:bg-emerald-100 transition-colors group">
+         <div class="w-14 h-14 bg-emerald-500 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
+          <svg class="w-7 h-7 text-white" viewbox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+          </svg>
+         </div>
+         <div>
+          <div class="font-semibold text-slate-800">
+           WhatsApp
+          </div>
+          <div id="contact-whatsapp-display" class="text-emerald-600">
+           +91 63978 84131
+          </div>
+         </div></a> <!-- Phone -->
+        <div class="flex items-center gap-4 p-4 bg-blue-50 rounded-2xl">
+         <div class="w-14 h-14 bg-blue-500 rounded-xl flex items-center justify-center">
+          <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+          </svg>
+         </div>
+         <div>
+          <div class="font-semibold text-slate-800">
+           Phone
+          </div>
+          <div id="contact-phone-display" class="text-blue-600">
+           +91 63978 84131
+          </div>
+         </div>
+        </div><!-- Email -->
+        <div class="flex items-center gap-4 p-4 bg-purple-50 rounded-2xl">
+         <div class="w-14 h-14 bg-purple-500 rounded-xl flex items-center justify-center">
+          <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+          </svg>
+         </div>
+         <div>
+          <div class="font-semibold text-slate-800">
+           Email
+          </div>
+          <div id="contact-email-display" class="text-purple-600">
+           mohdamaan5512@gmail.com
+          </div>
+         </div>
+        </div><!-- Social Links -->
+        <div class="flex items-center justify-center gap-4 mt-8"><span class="text-slate-600">Follow us:</span> <a href="#" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-gradient-to-br from-purple-500 via-pink-500 to-orange-500 rounded-xl flex items-center justify-center text-white hover:scale-110 transition-transform">
+          <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+          </svg></a>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Footer -->
+   <footer class="bg-slate-900 text-white py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12"><!-- Brand -->
+      <div class="lg:col-span-2"><a href="#home" class="flex items-center gap-2 mb-4">
+        <div class="w-12 h-12 bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-xl flex items-center justify-center">
+         <svg class="w-7 h-7 text-white" viewbox="0 0 24 24" fill="currentColor"><path d="M12 3L1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z" />
+         </svg>
+        </div>
+        <div><span class="text-xl font-bold">Study<span class="text-emerald-400">Pilot</span></span>
+         <p class="text-xs text-slate-400">Navigate Your Future with Confidence</p>
+        </div></a>
+       <p class="text-slate-400 mb-6 max-w-md">Your trusted partner for honest, affordable career counseling and admission guidance. Helping students make confident educational decisions since 2020.</p>
+       <div class="flex gap-4"><a href="#" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-slate-800 rounded-lg flex items-center justify-center text-slate-400 hover:text-white hover:bg-emerald-600 transition-all">
+         <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+         </svg></a>
+       </div>
+      </div><!-- Quick Links -->
+      <div>
+       <h4 class="text-lg font-semibold mb-6">Quick Links</h4>
+       <ul class="space-y-3">
+        <li><a href="#home" class="text-slate-400 hover:text-emerald-400 transition-colors">Home</a></li>
+        <li><a href="#services" class="text-slate-400 hover:text-emerald-400 transition-colors">Services</a></li>
+        <li><a href="#about" class="text-slate-400 hover:text-emerald-400 transition-colors">About Us</a></li>
+        <li><a href="#testimonials" class="text-slate-400 hover:text-emerald-400 transition-colors">Success Stories</a></li>
+        <li><a href="#contact" class="text-slate-400 hover:text-emerald-400 transition-colors">Contact</a></li>
+       </ul>
+      </div><!-- Services -->
+      <div>
+       <h4 class="text-lg font-semibold mb-6">Our Services</h4>
+       <ul class="space-y-3">
+        <li><a href="#services" class="text-slate-400 hover:text-emerald-400 transition-colors">Career Counseling</a></li>
+        <li><a href="#services" class="text-slate-400 hover:text-emerald-400 transition-colors">College Selection</a></li>
+        <li><a href="#services" class="text-slate-400 hover:text-emerald-400 transition-colors">Application Help</a></li>
+        <li><a href="#services" class="text-slate-400 hover:text-emerald-400 transition-colors">Exam Guidance</a></li>
+        <li><a href="#services" class="text-slate-400 hover:text-emerald-400 transition-colors">Counselling Support</a></li>
+       </ul>
+      </div>
+     </div><!-- Terms & Disclaimer -->
+     <div class="border-t border-slate-800 pt-8">
+      <div class="bg-slate-800/50 rounded-2xl p-6 mb-8">
+       <h4 class="text-sm font-semibold text-amber-400 mb-3">Important Disclaimer</h4>
+       <p class="text-slate-400 text-sm leading-relaxed">StudyPilot provides guidance and counseling services only. We do not guarantee admission to any specific college or university. Admission decisions are made solely by the respective institutions based on their criteria. Service fees are non-refundable once the consultation process begins. Results may vary based on individual circumstances.</p>
+      </div>
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+       <p class="text-slate-400 text-sm">© 2024 StudyPilot. All rights reserved.</p>
+       <div class="flex gap-6"><button onclick="showTermsModal()" class="text-slate-400 hover:text-emerald-400 text-sm transition-colors">Terms &amp; Conditions</button> <button onclick="showPrivacyModal()" class="text-slate-400 hover:text-emerald-400 text-sm transition-colors">Privacy Policy</button>
+       </div>
+      </div>
+     </div>
+    </div>
+   </footer><!-- Floating WhatsApp Button --> <a href="#" id="whatsapp-float" class="whatsapp-float w-16 h-16 bg-emerald-500 rounded-full flex items-center justify-center shadow-lg shadow-emerald-500/30 pulse-green" target="_blank" rel="noopener noreferrer">
+    <svg class="w-8 h-8 text-white" viewbox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </svg></a> <!-- Terms Modal -->
+   <div id="terms-modal" class="fixed inset-0 z-50 hidden">
+    <div class="absolute inset-0 bg-black/60 backdrop-blur-sm" onclick="closeModals()"></div>
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-2xl max-h-[80%] bg-white rounded-3xl overflow-hidden">
+     <div class="p-6 border-b border-slate-100 flex items-center justify-between">
+      <h3 class="text-xl font-bold text-slate-800">Terms &amp; Conditions</h3><button onclick="closeModals()" class="p-2 hover:bg-slate-100 rounded-lg transition-colors">
+       <svg class="w-6 h-6 text-slate-500" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+       </svg></button>
+     </div>
+     <div class="p-6 overflow-y-auto max-h-96">
+      <div class="prose prose-slate max-w-none">
+       <h4 class="text-lg font-semibold mb-3">1. Services Provided</h4>
+       <p class="text-slate-600 mb-4">StudyPilot provides career counseling and admission guidance services only. We assist students with career planning, college selection, application processes, and exam preparation guidance.</p>
+       <h4 class="text-lg font-semibold mb-3">2. No Admission Guarantee</h4>
+       <p class="text-slate-600 mb-4">We do not guarantee admission to any specific college, university, or program. Admission decisions are made solely by the respective educational institutions based on their criteria and policies.</p>
+       <h4 class="text-lg font-semibold mb-3">3. Service Fees</h4>
+       <p class="text-slate-600 mb-4">All service fees are non-refundable once the consultation process begins. Fee structures vary based on the services selected and will be communicated clearly before engagement.</p>
+       <h4 class="text-lg font-semibold mb-3">4. User Responsibility</h4>
+       <p class="text-slate-600 mb-4">Students and parents are responsible for providing accurate information. Final decisions regarding educational choices rest with the student and their family.</p>
+       <h4 class="text-lg font-semibold mb-3">5. Confidentiality</h4>
+       <p class="text-slate-600 mb-4">We maintain confidentiality of all personal information shared during consultations. Information will not be shared with third parties without consent.</p>
+      </div>
+     </div>
+    </div>
+   </div><!-- Privacy Modal -->
+   <div id="privacy-modal" class="fixed inset-0 z-50 hidden">
+    <div class="absolute inset-0 bg-black/60 backdrop-blur-sm" onclick="closeModals()"></div>
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-2xl max-h-[80%] bg-white rounded-3xl overflow-hidden">
+     <div class="p-6 border-b border-slate-100 flex items-center justify-between">
+      <h3 class="text-xl font-bold text-slate-800">Privacy Policy</h3><button onclick="closeModals()" class="p-2 hover:bg-slate-100 rounded-lg transition-colors">
+       <svg class="w-6 h-6 text-slate-500" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+       </svg></button>
+     </div>
+     <div class="p-6 overflow-y-auto max-h-96">
+      <div class="prose prose-slate max-w-none">
+       <h4 class="text-lg font-semibold mb-3">Information We Collect</h4>
+       <p class="text-slate-600 mb-4">We collect personal information including name, contact details, educational background, and career preferences to provide our services effectively.</p>
+       <h4 class="text-lg font-semibold mb-3">How We Use Your Information</h4>
+       <p class="text-slate-600 mb-4">Your information is used solely for providing career guidance services, communicating updates, and improving our services. We do not sell your data to third parties.</p>
+       <h4 class="text-lg font-semibold mb-3">Data Security</h4>
+       <p class="text-slate-600 mb-4">We implement appropriate security measures to protect your personal information from unauthorized access, alteration, or disclosure.</p>
+       <h4 class="text-lg font-semibold mb-3">Your Rights</h4>
+       <p class="text-slate-600 mb-4">You have the right to access, correct, or delete your personal information at any time by contacting us.</p>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <script>
+    // Default configuration
+    const defaultConfig = {
+      hero_heading: "Guiding Your Career, One Right Decision at a Time",
+      hero_subheading: "Admission Guidance • Career Counseling • Exam Support",
+      whatsapp_number: "916397884131",
+      phone_number: "+91 63978 84131",
+      email_address: "mohdamaan5512@gmail.com",
+      background_color: "#ffffff",
+      primary_color: "#10b981",
+      text_color: "#1e293b",
+      secondary_surface_color: "#f8fafc",
+      secondary_action_color: "#0f172a"
+    };
+
+    let config = { ...defaultConfig };
+
+    // Initialize Element SDK
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange: async (newConfig) => {
+          config = { ...defaultConfig, ...newConfig };
+          updateUI();
+        },
+        mapToCapabilities: (cfg) => ({
+          recolorables: [
+            {
+              get: () => cfg.background_color || defaultConfig.background_color,
+              set: (value) => {
+                config.background_color = value;
+                window.elementSdk.setConfig({ background_color: value });
+              }
+            },
+            {
+              get: () => cfg.secondary_surface_color || defaultConfig.secondary_surface_color,
+              set: (value) => {
+                config.secondary_surface_color = value;
+                window.elementSdk.setConfig({ secondary_surface_color: value });
+              }
+            },
+            {
+              get: () => cfg.text_color || defaultConfig.text_color,
+              set: (value) => {
+                config.text_color = value;
+                window.elementSdk.setConfig({ text_color: value });
+              }
+            },
+            {
+              get: () => cfg.primary_color || defaultConfig.primary_color,
+              set: (value) => {
+                config.primary_color = value;
+                window.elementSdk.setConfig({ primary_color: value });
+              }
+            },
+            {
+              get: () => cfg.secondary_action_color || defaultConfig.secondary_action_color,
+              set: (value) => {
+                config.secondary_action_color = value;
+                window.elementSdk.setConfig({ secondary_action_color: value });
+              }
+            }
+          ],
+          borderables: [],
+          fontEditable: undefined,
+          fontSizeable: undefined
+        }),
+        mapToEditPanelValues: (cfg) => new Map([
+          ["hero_heading", cfg.hero_heading || defaultConfig.hero_heading],
+          ["hero_subheading", cfg.hero_subheading || defaultConfig.hero_subheading],
+          ["whatsapp_number", cfg.whatsapp_number || defaultConfig.whatsapp_number],
+          ["phone_number", cfg.phone_number || defaultConfig.phone_number],
+          ["email_address", cfg.email_address || defaultConfig.email_address]
+        ])
+      });
+    }
+
+    function updateUI() {
+      // Update hero content
+      const heroHeading = document.getElementById('hero-heading');
+      const heroSubheading = document.getElementById('hero-subheading');
+      
+      if (heroHeading) {
+        const heading = config.hero_heading || defaultConfig.hero_heading;
+        heroHeading.innerHTML = heading.replace('One Right Decision', '<span class="text-emerald-400">One Right Decision</span>');
+      }
+      
+      if (heroSubheading) {
+        heroSubheading.textContent = config.hero_subheading || defaultConfig.hero_subheading;
+      }
+
+      // Update WhatsApp links
+      const whatsappNumber = config.whatsapp_number || defaultConfig.whatsapp_number;
+      const whatsappUrl = `https://wa.me/${whatsappNumber.replace(/\D/g, '')}?text=Hi,%20I%20need%20career%20guidance%20from%20StudyPilot`;
+      
+      const whatsappBtns = [
+        document.getElementById('hero-whatsapp-btn'),
+        document.getElementById('cta-whatsapp-btn'),
+        document.getElementById('contact-whatsapp-link'),
+        document.getElementById('whatsapp-float')
+      ];
+      
+      whatsappBtns.forEach(btn => {
+        if (btn) btn.href = whatsappUrl;
+      });
+
+      // Update contact displays
+      const phoneDisplay = document.getElementById('contact-phone-display');
+      const emailDisplay = document.getElementById('contact-email-display');
+      const whatsappDisplay = document.getElementById('contact-whatsapp-display');
+      
+      if (phoneDisplay) phoneDisplay.textContent = config.phone_number || defaultConfig.phone_number;
+      if (emailDisplay) emailDisplay.textContent = config.email_address || defaultConfig.email_address;
+      if (whatsappDisplay) whatsappDisplay.textContent = config.phone_number || defaultConfig.phone_number;
+    }
+
+    // Mobile menu functionality
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const closeMenuBtn = document.getElementById('close-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.add('active');
+      });
+    }
+
+    if (closeMenuBtn && mobileMenu) {
+      closeMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.remove('active');
+      });
+    }
+
+    mobileNavLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('active');
+      });
+    });
+
+    // FAQ Accordion
+    const faqButtons = document.querySelectorAll('.faq-button');
+    faqButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const content = button.nextElementSibling;
+        const icon = button.querySelector('.faq-icon');
+        const isOpen = !content.classList.contains('hidden');
+        
+        // Close all FAQs
+        document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+        document.querySelectorAll('.faq-icon').forEach(i => i.style.transform = 'rotate(0deg)');
+        
+        // Toggle current FAQ
+        if (!isOpen) {
+          content.classList.remove('hidden');
+          icon.style.transform = 'rotate(180deg)';
+        }
+      });
+    });
+
+
+
+    // Modal functions
+    function showTermsModal() {
+      document.getElementById('terms-modal').classList.remove('hidden');
+    }
+
+    function showPrivacyModal() {
+      document.getElementById('privacy-modal').classList.remove('hidden');
+    }
+
+    function closeModals() {
+      document.getElementById('terms-modal').classList.add('hidden');
+      document.getElementById('privacy-modal').classList.add('hidden');
+    }
+
+    // Navbar scroll effect
+    let lastScroll = 0;
+    const navbar = document.getElementById('navbar');
+    
+    window.addEventListener('scroll', () => {
+      const currentScroll = window.pageYOffset;
+      
+      if (currentScroll > 100) {
+        navbar.classList.add('shadow-md');
+      } else {
+        navbar.classList.remove('shadow-md');
+      }
+      
+      lastScroll = currentScroll;
+    });
+
+    // Initialize UI on load
+    updateUI();
+    
+    // Typing animation for brand text
+    setTimeout(() => {
+      const brandText = document.getElementById('brand-text');
+      if (brandText) {
+        brandText.classList.add('typing-complete');
+      }
+    }, 2500);
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9c050fc3938d3b3a',t:'MTc2ODgxMjM4Ni4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
